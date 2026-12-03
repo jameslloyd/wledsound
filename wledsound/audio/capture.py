@@ -171,7 +171,9 @@ class AudioCapture:
             "-h", self.snapserver_host,
             "-p", str(self.snapserver_port),
             "--player", "file:filename=stdout",
-            "--logsink", "null"
+            "--logsink", "null",
+            "--hostID", "wledsound",
+            "--instance", "1"
         ]
         logger.info(f"Spawning snapclient: {' '.join(cmd)}")
         try:
